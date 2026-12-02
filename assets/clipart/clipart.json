@@ -1,0 +1,94 @@
+{
+	"categories": [
+		{
+			"id": "love",
+			"name": "Love"
+		},
+		{
+			"id": "celebration",
+			"name": "Celebration"
+		},
+		{
+			"id": "coffee",
+			"name": "Coffee"
+		},
+		{
+			"id": "nature",
+			"name": "Nature"
+		}
+	],
+	"items": [
+		{
+			"id": "heart",
+			"name": "Heart",
+			"category": "love",
+			"file": "love/heart.svg"
+		},
+		{
+			"id": "hearts",
+			"name": "Hearts",
+			"category": "love",
+			"file": "love/hearts.svg"
+		},
+		{
+			"id": "sparkle",
+			"name": "Sparkle",
+			"category": "love",
+			"file": "love/sparkle.svg"
+		},
+		{
+			"id": "star",
+			"name": "Star",
+			"category": "celebration",
+			"file": "celebration/star.svg"
+		},
+		{
+			"id": "cake",
+			"name": "Cake",
+			"category": "celebration",
+			"file": "celebration/cake.svg"
+		},
+		{
+			"id": "balloon",
+			"name": "Balloon",
+			"category": "celebration",
+			"file": "celebration/balloon.svg"
+		},
+		{
+			"id": "crown",
+			"name": "Crown",
+			"category": "celebration",
+			"file": "celebration/crown.svg"
+		},
+		{
+			"id": "cup",
+			"name": "Coffee cup",
+			"category": "coffee",
+			"file": "coffee/cup.svg"
+		},
+		{
+			"id": "bean",
+			"name": "Coffee bean",
+			"category": "coffee",
+			"file": "coffee/bean.svg"
+		},
+		{
+			"id": "flower",
+			"name": "Flower",
+			"category": "nature",
+			"file": "nature/flower.svg"
+		},
+		{
+			"id": "sun",
+			"name": "Sun",
+			"category": "nature",
+			"file": "nature/sun.svg"
+		},
+		{
+			"id": "paw",
+			"name": "Paw",
+			"category": "nature",
+			"file": "nature/paw.svg"
+		}
+	]
+}

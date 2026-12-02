@@ -1,0 +1,99 @@
+/* Mugvio admin screens. Follows WordPress admin styles, with a few calm cards. */
+.mugvio-admin { max-width: 1080px; }
+.mugvio-admin__head { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin: 16px 0 12px; flex-wrap: wrap; }
+.mugvio-admin__brand { display: flex; align-items: center; gap: 12px; }
+.mugvio-admin__brand img { border-radius: 10px; }
+.mugvio-admin__brand h1 { margin: 0; padding: 0; font-size: 23px; line-height: 1.2; }
+.mugvio-admin__brand p { margin: 2px 0 0; color: #646970; }
+.mugvio-admin__pro { margin: 0; display: flex; align-items: center; gap: 6px; font-size: 13px; }
+.mugvio-admin__pro-hide { text-decoration: none; color: #8c8f94; font-size: 16px; line-height: 1; padding: 2px 6px; border-radius: 4px; }
+.mugvio-admin__pro-hide:hover, .mugvio-admin__pro-hide:focus { color: #1d2327; background: #f0f0f1; }
+.mugvio-admin__tabs { margin-bottom: 0; }
+.mugvio-admin__body { padding-top: 16px; }
+
+.mugvio-card { background: #fff; border: 1px solid #dcdcde; border-radius: 8px; padding: 4px 24px 16px; margin: 0 0 16px; }
+.mugvio-card > h2 { font-size: 15px; margin: 18px 0 6px; }
+.mugvio-card .form-table th { width: 220px; }
+
+/* Quick start guide */
+.mugvio-guide { background: linear-gradient(135deg, #f5f3ff 0%, #fff 60%); border: 1px solid #ddd6fe; border-radius: 12px; padding: 16px 24px 8px; margin: 0 0 20px; }
+.mugvio-guide__head { display: flex; justify-content: space-between; align-items: center; }
+.mugvio-guide__head h2 { margin: 4px 0 8px; font-size: 17px; }
+.mugvio-guide__hide { font-size: 13px; }
+.mugvio-guide__steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.mugvio-guide__steps li { display: flex; gap: 12px; margin: 0; }
+.mugvio-guide__steps h3 { margin: 4px 0 4px; font-size: 14px; }
+.mugvio-guide__steps p { margin: 0 0 8px; color: #50575e; }
+.mugvio-guide__num { flex: none; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 999px; background: #4f46e5; color: #fff; font-weight: 600; }
+.mugvio-guide__steps li.is-done .mugvio-guide__num { background: #00a32a; }
+.mugvio-guide__links { display: flex; gap: 8px; flex-wrap: wrap; }
+
+/* Radio cards */
+.mugvio-choices { display: flex; gap: 8px; flex-wrap: wrap; }
+.mugvio-choices.is-stacked { flex-direction: column; max-width: 640px; }
+.mugvio-choice { display: flex; gap: 10px; align-items: flex-start; padding: 10px 14px; border: 1px solid #dcdcde; border-radius: 8px; cursor: pointer; background: #fff; }
+.mugvio-choice:hover { border-color: #8c8f94; }
+.mugvio-choice:has(input:checked) { border-color: #4f46e5; box-shadow: 0 0 0 1px #4f46e5; background: #f5f3ff; }
+.mugvio-choice input { margin-top: 2px; }
+.mugvio-choice span { display: flex; flex-direction: column; gap: 2px; }
+.mugvio-choice small { color: #646970; }
+
+/* Fonts */
+.mugvio-fonts { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; margin: 12px 0; }
+.mugvio-fonts li { margin: 0; padding: 12px 14px; border: 1px solid #dcdcde; border-radius: 8px; display: flex; flex-direction: column; gap: 2px; }
+.mugvio-fonts__sample { font-size: 24px; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: #1d2327; }
+.mugvio-fonts__meta { color: #646970; font-size: 12px; }
+
+/* Clipart */
+.mugvio-upload p { display: flex; gap: 12px; align-items: center; }
+.mugvio-upload label { width: 90px; font-weight: 600; }
+.mugvio-clipart { display: grid; grid-template-columns: repeat(auto-fill, minmax(110px, 1fr)); gap: 10px; margin: 12px 0; }
+.mugvio-clipart li { margin: 0; padding: 12px; border: 1px solid #dcdcde; border-radius: 8px; display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; }
+.mugvio-clipart img { width: 56px; height: 56px; object-fit: contain; }
+
+/* Product data panel */
+.mugvio-product-panel .mugvio-heading { margin-bottom: 0; }
+.mugvio-product-panel .mugvio-heading .description { display: block; margin: 4px 0 0; }
+.mugvio-product-panel .mugvio-size-row label { display: inline-flex; gap: 6px; align-items: center; }
+.mugvio-product-panel .mugvio-dims input[type="number"] { width: 70px; float: none; }
+.mugvio-product-panel .mugvio-dims .description { display: block; margin: 4px 0 0; }
+.mugvio-product-panel .mugvio-font-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 8px 16px; padding: 4px 12px 12px 162px; }
+.mugvio-product-panel .mugvio-font-group h4 { margin: 0 0 6px; font-size: 13px; }
+.mugvio-product-panel .mugvio-font-grid label { display: block; float: none; width: auto; margin: 0 0 4px; padding: 0; }
+.mugvio-product-panel .mugvio-checks { display: inline-flex; flex-wrap: wrap; gap: 4px 16px; }
+.mugvio-product-panel .mugvio-checks .mugvio-inline { float: none; width: auto; margin: 0; padding: 0; }
+.mugvio-product-panel .mugvio-attr-map[hidden] { display: none; }
+.mugvio-product-panel .mugvio-attr-map select { margin-right: 8px; }
+.mugvio-swatch-preview { display: flex; gap: 4px; margin: 6px 0 0 162px; }
+.mugvio-swatch-preview i { width: 18px; height: 18px; border-radius: 999px; box-shadow: inset 0 0 0 1px rgb(0 0 0 / .15); }
+@media (max-width: 782px) {
+	.mugvio-product-panel .mugvio-font-grid, .mugvio-swatch-preview { padding-left: 12px; margin-left: 12px; }
+}
+
+/* Order screen */
+.mugvio-order-item { display: flex; gap: 12px; align-items: flex-start; margin: 10px 0 4px; padding: 10px; border: 1px solid #dcdcde; border-radius: 8px; background: #fbfbfc; max-width: 640px; }
+.mugvio-order-item__thumb img { display: block; border-radius: 6px; background: #f0f0f1; }
+.mugvio-order-item__body { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.mugvio-order-item__status { color: #50575e; }
+.mugvio-order-item__actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.mugvio-order-item__actions [hidden] { display: none; }
+
+/* Pro card (settings page only, dismissible) */
+.mugvio-pro { position: relative; display: grid; grid-template-columns: 240px 1fr; gap: 24px; align-items: center; margin: 0 0 20px; padding: 18px 24px 18px 18px; border-radius: 12px; color: #fff; background: radial-gradient(120% 140% at 0% 0%, #7C6CFF 0%, #5B3FE0 45%, #2E1A8F 100%); box-shadow: 0 12px 30px -18px rgba(46, 26, 143, .8); overflow: hidden; }
+.mugvio-pro__media { position: relative; width: 240px; height: 240px; border-radius: 10px; overflow: hidden; background: #3B1FA8; }
+.mugvio-pro__video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.mugvio-pro__body h2 { color: #fff; font-size: 22px; line-height: 1.25; margin: 0 0 8px; }
+.mugvio-pro__body p { color: rgba(255,255,255,.9); font-size: 14px; margin: 0 0 10px; max-width: 560px; }
+.mugvio-pro__body ul { margin: 0 0 14px; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 18px; max-width: 620px; }
+.mugvio-pro__body li { position: relative; padding-left: 22px; margin: 0; font-size: 13px; color: #fff; }
+.mugvio-pro__body li::before { content: ""; position: absolute; left: 0; top: 4px; width: 12px; height: 7px; border: solid #FDE68A; border-width: 0 0 2px 2px; transform: rotate(-45deg); }
+.mugvio-pro__actions { display: flex; gap: 10px; flex-wrap: wrap; }
+.mugvio-pro__actions .button-primary { background: #FDE68A; border-color: #FDE68A; color: #2E1A8F; font-weight: 600; }
+.mugvio-pro__actions .button-primary:hover, .mugvio-pro__actions .button-primary:focus { background: #fff; border-color: #fff; color: #2E1A8F; }
+.mugvio-pro__actions .button:not(.button-primary) { background: transparent; border-color: rgba(255,255,255,.7); color: #fff; }
+.mugvio-pro__actions .button:not(.button-primary):hover, .mugvio-pro__actions .button:not(.button-primary):focus { background: rgba(255,255,255,.12); color: #fff; }
+.mugvio-pro__hide { position: absolute; top: 8px; right: 12px; color: rgba(255,255,255,.8); text-decoration: none; font-size: 20px; line-height: 1; padding: 4px 6px; border-radius: 4px; }
+.mugvio-pro__hide:hover, .mugvio-pro__hide:focus { color: #fff; background: rgba(255,255,255,.15); }
+.mugvio-pro a:focus { box-shadow: 0 0 0 2px #fff; outline: none; }
+@media (max-width: 782px) { .mugvio-pro { grid-template-columns: 1fr; } .mugvio-pro__media { width: 100%; height: 220px; } .mugvio-pro__body ul { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .mugvio-pro__video { display: none; } .mugvio-pro__media { background: #3B1FA8 url("../images/pro-3d-preview.jpg") center / cover no-repeat; } }

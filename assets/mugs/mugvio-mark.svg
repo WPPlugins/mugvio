@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7C6CFF"/>
+      <stop offset=".55" stop-color="#5B3FE0"/>
+      <stop offset="1" stop-color="#3B1FA8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".28" cy=".2" r=".75">
+      <stop offset="0" stop-color="#fff" stop-opacity=".35"/>
+      <stop offset=".6" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C9C3F2"/>
+      <stop offset=".18" stop-color="#F3F1FF"/>
+      <stop offset=".34" stop-color="#FFFFFF"/>
+      <stop offset=".72" stop-color="#EEECFB"/>
+      <stop offset="1" stop-color="#B7AFE8"/>
+    </linearGradient>
+    <linearGradient id="handle" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#B9B1EA"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E4E0FA"/>
+    </linearGradient>
+    <radialGradient id="coffee" cx=".45" cy=".35" r=".7">
+      <stop offset="0" stop-color="#9A6440"/>
+      <stop offset=".7" stop-color="#5E3520"/>
+      <stop offset="1" stop-color="#3E2113"/>
+    </radialGradient>
+    <linearGradient id="heart" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FF7AA8"/>
+      <stop offset="1" stop-color="#F0326E"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#B0124F" flood-opacity=".35"/>
+    </filter>
+    <clipPath id="bodyClip">
+      <path d="M128 176 V362 C128 392 182 410 236 410 C290 410 344 392 344 362 V176 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background tile -->
+  <rect width="512" height="512" rx="116" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="116" fill="url(#glow)"/>
+
+  <g transform="translate(-14 6)">
+  <!-- Steam -->
+  <g fill="none" stroke="#fff" stroke-linecap="round" stroke-width="13" opacity=".8">
+    <path d="M196 140 C178 118 214 104 196 80"/>
+    <path d="M238 132 C218 106 258 92 238 62" opacity=".9"/>
+    <path d="M280 140 C262 118 298 104 280 80"/>
+  </g>
+
+  <!-- Contact shadow -->
+  <ellipse cx="252" cy="418" rx="132" ry="20" fill="#1A0B5E" opacity=".55" filter="url(#shadow)"/>
+
+  <!-- Handle -->
+  <path d="M336 222 C412 214 420 336 336 330" fill="none" stroke="#8F84D8" stroke-width="40" stroke-linecap="round"/>
+  <path d="M336 222 C406 216 412 330 336 326" fill="none" stroke="url(#handle)" stroke-width="32" stroke-linecap="round"/>
+
+  <!-- Body -->
+  <path d="M128 176 V362 C128 392 182 410 236 410 C290 410 344 392 344 362 V176 Z" fill="url(#body)"/>
+
+  <!-- Printed design, slightly wrapped -->
+  <g clip-path="url(#bodyClip)">
+    <path filter="url(#soft)" fill="url(#heart)"
+      d="M236 330 C204 308 182 288 182 262 C182 244 196 231 212 231 C223 231 231 237 236 246 C241 237 249 231 260 231 C276 231 290 244 290 262 C290 288 268 308 236 330 Z"/>
+    <path d="M204 252 C206 244 212 240 219 240" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="6" stroke-linecap="round"/>
+    <!-- sparkles -->
+    <path fill="#FFC53D" d="M162 222 l5 12 12 5 -12 5 -5 12 -5 -12 -12 -5 12 -5 Z"/>
+    <path fill="#7C6CFF" d="M306 300 l4 9 9 4 -9 4 -4 9 -4 -9 -9 -4 9 -4 Z"/>
+    <path fill="#7C6CFF" d="M300 218 l3 6 6 3 -6 3 -3 6 -3 -6 -6 -3 6 -3 Z" opacity=".8"/>
+    <!-- vertical gloss -->
+    <rect x="160" y="176" width="22" height="234" fill="url(#gloss)" opacity=".7"/>
+  </g>
+
+  <!-- Rim + coffee -->
+  <ellipse cx="236" cy="176" rx="108" ry="28" fill="url(#rim)"/>
+  <ellipse cx="236" cy="178" rx="94" ry="20" fill="url(#coffee)"/>
+  <path d="M176 172 C200 164 232 162 258 166" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

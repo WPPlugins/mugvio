@@ -1,0 +1,1645 @@
+# Copyright (C) 2026 Berkay Yavuz
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Mugvio 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/mugvio\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-29T18:07:33+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: mugvio\n"
+
+#. Plugin Name of the plugin
+#: mugvio.php
+#: includes/admin/class-mugvio-admin.php:55
+#: includes/admin/class-mugvio-admin.php:56
+#: includes/admin/class-mugvio-admin.php:186
+#: includes/admin/class-mugvio-product-tab.php:32
+msgid "Mugvio"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: mugvio.php
+msgid "https://berkayyavuz.com/mugvio"
+msgstr ""
+
+#. Description of the plugin
+#: mugvio.php
+msgid "Let customers design personalized mugs with live preview, photos and text. Print-ready files for every order."
+msgstr ""
+
+#. Author of the plugin
+#: mugvio.php
+msgid "Berkay Yavuz"
+msgstr ""
+
+#. Author URI of the plugin
+#: mugvio.php
+msgid "https://berkayyavuz.com"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:63
+msgid "Mugvio Settings"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:63
+#: includes/admin/class-mugvio-admin.php:140
+msgid "Settings"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:171
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:175
+msgid "Appearance"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:176
+msgid "Uploads & privacy"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:177
+#: includes/admin/class-mugvio-product-tab.php:196
+msgid "Fonts"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:178
+#: includes/class-mugvio-clipart.php:226
+#: includes/class-mugvio-design.php:256
+#: assets/js/editor/editor.js:360
+#: assets/js/editor/editor.js:574
+#: assets/js/editor/editor.js:595
+msgid "Clipart"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:187
+msgid "Personalized mugs with a live preview and print-ready files."
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:194
+msgid "Mugvio settings sections"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:221
+msgid "Your sample mug product is ready. Open it to see the editor in action."
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:222
+msgid "Clipart added."
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:223
+msgid "Clipart removed."
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:224
+msgid "The clipart could not be added. Please use a PNG file (or a simple SVG if you are an administrator)."
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:225
+#: assets/js/mugvio-product.js:42
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:247
+msgid "Hide this card"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:252
+msgid "Let shoppers spin their mug in 3D"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:253
+msgid "With Mugvio Pro, customers see their own design on a realistic 3D mug, turn it with a finger and zoom in — the moment they fall in love with it."
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:255
+msgid "3D mug view and auto-rotating showcase"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:256
+msgid "\"Save image\" for shoppers to share their mug"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:257
+msgid "12 extra templates and your own fonts"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:258
+msgid "PDF print files and bulk ZIP downloads"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:261
+msgid "Explore Pro"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:263
+msgid "Try Pro free for 7 days"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:305
+msgid "Create your first personalized mug"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:306
+msgid "Create a ready-made sample product, or open any product and tick \"Personalized mug\" in the Mugvio tab."
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:308
+msgid "Edit product"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:310
+msgid "Create a sample mug product"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:311
+msgid "Choose a product"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:316
+msgid "Make it match your store"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:317
+msgid "Pick the accent color, corner style and where the editor appears."
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:318
+msgid "Appearance settings"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:322
+msgid "Try it like a customer"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:323
+msgid "Design a mug, add it to the cart and place a test order. The print file waits for you on the order screen."
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:324
+msgid "View the product"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:330
+msgid "Quick start"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:331
+msgid "Hide guide"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:338
+msgid "(done)"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:367
+msgid "Editor look"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:370
+#: includes/admin/class-mugvio-product-tab.php:342
+#: assets/js/editor/editor.js:830
+msgid "Accent color"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:373
+msgid "Leave empty to use your theme’s accent color."
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:377
+#: includes/admin/class-mugvio-admin.php:388
+msgid "Corners"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:384
+msgid "Sharp"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:385
+#: assets/js/editor/editor.js:731
+msgid "Rounded"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:386
+msgid "Extra round"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:394
+#: includes/admin/class-mugvio-admin.php:405
+msgid "Panel"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:401
+msgid "Light"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:402
+msgid "Dark"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:403
+msgid "Match device"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:413
+#: includes/admin/class-mugvio-admin.php:424
+msgid "Editor position on the product page"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:419
+msgid "Instead of the product images"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:419
+msgid "Recommended. The live mug preview takes the place of the gallery, next to the price and Add to cart."
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:420
+msgid "Full width below the product summary"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:420
+msgid "Best for wide layouts."
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:421
+msgid "Above the Add to cart button"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:421
+msgid "Inside the product summary column."
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:422
+msgid "Only where I place the shortcode"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:422
+msgid "Use [mugvio_designer] or [mugvio_designer product_id=\"123\"]."
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:440
+msgid "Customer photos"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:443
+msgid "Maximum photo size"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:444
+msgid "MB"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:445
+msgid "Large photos are resized in the browser before upload, so most phone photos stay well below this."
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:448
+msgid "Uploads per visitor per hour"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:450
+msgid "Protects your server from abuse."
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:455
+msgid "Privacy"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:458
+msgid "Delete unused designs after"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:459
+msgid "days"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:460
+msgid "Photos and designs that never became an order are removed automatically. Designs in orders are kept with the order."
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:463
+msgid "When deleting the plugin"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:464
+msgid "Also delete all Mugvio data (settings, customer photos, previews and print files)"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:520
+msgid "Latin"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:521
+msgid "Extended Latin (Turkish, Polish …)"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:522
+msgid "Japanese"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:526
+msgid "Font library"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:527
+msgid "All fonts are open-licensed (SIL Open Font License), included with the plugin and loaded only when a shopper uses them. Choose which fonts each product offers in its Mugvio tab."
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:567
+msgid "Add your own clipart"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:572
+#: includes/pro/class-mugvio-pro__premium_only.php:199
+msgid "File"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:576
+#: includes/pro/class-mugvio-pro__premium_only.php:200
+msgid "Name"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:580
+#: includes/pro/class-mugvio-pro__premium_only.php:201
+msgid "Category"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:582
+#: includes/class-mugvio-clipart.php:40
+msgid "My clipart"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:592
+msgid "PNG with a transparent background, or SVG. SVG files are cleaned for security; SVGs drawn with \"currentColor\" can be recolored by shoppers."
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:593
+msgid "PNG with a transparent background."
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:597
+msgid "Add clipart"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:603
+msgid "Your clipart"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:609
+#: includes/pro/class-mugvio-pro__premium_only.php:218
+msgid "Remove"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:617
+msgid "Starter set"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:646
+#: includes/admin/class-mugvio-admin.php:656
+#: includes/class-mugvio-orders.php:258
+#: includes/class-mugvio-orders.php:341
+#: includes/pro/class-mugvio-pro__premium_only.php:251
+#: includes/pro/class-mugvio-pro__premium_only.php:291
+msgid "You do not have permission to do this."
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:659
+msgid "Personalized Mug"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:662
+msgid "Glossy ceramic mug, personalized by you. Add names, photos and text — see it live before you order."
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:663
+msgid "Dishwasher and microwave safe ceramic mug, printed in high definition. Design yours with the live preview above."
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:698
+#: includes/admin/class-mugvio-product-tab.php:103
+msgid "Personalized mug"
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:47
+#: assets/js/editor/templates.js:35
+msgid "Name mug"
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:48
+#: assets/js/editor/templates.js:44
+msgid "Photo mug"
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:49
+#: assets/js/editor/templates.js:53
+msgid "Birthday"
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:50
+#: assets/js/editor/templates.js:64
+msgid "Mother's Day"
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:51
+#: includes/class-mugvio-clipart.php:36
+#: assets/js/editor/templates.js:74
+msgid "Love"
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:52
+#: assets/js/editor/templates.js:83
+msgid "Coffee quote"
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:63
+#: includes/class-mugvio-design.php:279
+#: assets/js/editor/editor.js:793
+#: assets/js/editor/editor.js:804
+msgid "White"
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:64
+#: includes/class-mugvio-design.php:271
+#: assets/js/editor/editor.js:794
+#: assets/js/editor/editor.js:805
+msgid "Black"
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:65
+#: includes/class-mugvio-design.php:277
+#: assets/js/editor/editor.js:795
+#: assets/js/editor/editor.js:806
+msgid "Color inside"
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:66
+#: includes/class-mugvio-design.php:274
+#: assets/js/editor/editor.js:796
+msgid "Color inside & handle"
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:77
+#: includes/class-mugvio-design.php:222
+#: assets/js/editor/editor.js:475
+#: assets/js/editor/editor.js:813
+#: assets/js/editor/editor.js:1260
+msgid "15 oz"
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:77
+#: includes/class-mugvio-design.php:222
+#: assets/js/editor/editor.js:475
+#: assets/js/editor/editor.js:813
+#: assets/js/editor/editor.js:1260
+msgid "11 oz"
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:90
+#: includes/pro/class-mugvio-pro__premium_only.php:203
+#: assets/js/editor/editor.js:645
+msgid "Script"
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:91
+#: includes/pro/class-mugvio-pro__premium_only.php:204
+#: assets/js/editor/editor.js:646
+msgid "Serif"
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:92
+#: includes/pro/class-mugvio-pro__premium_only.php:205
+#: assets/js/editor/editor.js:647
+msgid "Sans"
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:93
+#: includes/pro/class-mugvio-pro__premium_only.php:206
+#: assets/js/editor/editor.js:648
+msgid "Display"
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:94
+#: includes/pro/class-mugvio-pro__premium_only.php:207
+#: assets/js/editor/editor.js:649
+msgid "Handwriting"
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:104
+msgid "Show the \"Design your mug\" editor on this product."
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:113
+msgid "Mug sizes and print area"
+msgstr ""
+
+#. translators: %s: mug size.
+#: includes/admin/class-mugvio-product-tab.php:122
+#, php-format
+msgid "Print width in inches for %s"
+msgstr ""
+
+#. translators: %s: mug size.
+#: includes/admin/class-mugvio-product-tab.php:124
+#, php-format
+msgid "Print height in inches for %s"
+msgstr ""
+
+#. translators: %s: mug size.
+#: includes/admin/class-mugvio-product-tab.php:125
+msgid "in"
+msgstr ""
+
+#. translators: 1: width in inches, 2: height in inches, 3: width in pixels, 4: height in pixels.
+#: includes/admin/class-mugvio-product-tab.php:129
+#, php-format
+msgid "Default %1$s × %2$s in (%3$d × %4$d px at 300 DPI)"
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:139
+msgid "Default size"
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:150
+msgid "Starting template"
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:163
+msgid "Photo required"
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:164
+msgid "Shoppers must add at least one photo."
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:172
+msgid "Text required"
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:173
+msgid "Shoppers must add some text."
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:181
+msgid "Character limit per text"
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:197
+msgid "Leave all unchecked to offer every font."
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:221
+msgid "Text & clipart colors"
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:223
+#: includes/admin/class-mugvio-product-tab.php:251
+msgid "Hex colors separated by commas."
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:230
+msgid "Any color"
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:231
+msgid "Let shoppers pick any color, not only the list above."
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:238
+msgid "Mug styles"
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:249
+msgid "Inside & handle colors"
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:273
+msgid "Link to variations"
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:274
+msgid "When a shopper picks a variation, the mug preview follows (and the other way around). Save the product after adding attributes to see their values here."
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:279
+msgid "No variation attributes yet."
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:282
+msgid "— Not linked —"
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:289
+msgid "Size attribute"
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:303
+#: includes/admin/class-mugvio-product-tab.php:337
+msgid "— Ignore —"
+msgstr ""
+
+#: includes/admin/class-mugvio-product-tab.php:317
+msgid "Mug color attribute"
+msgstr ""
+
+#: includes/class-mugvio-cart.php:73
+msgid "Please design your mug before adding it to the cart."
+msgstr ""
+
+#: includes/class-mugvio-cart.php:136
+#: includes/class-mugvio-cart.php:159
+#: includes/class-mugvio-cart.php:160
+#: includes/class-mugvio-orders.php:413
+#: includes/class-mugvio-orders.php:436
+msgid "Your personalized mug"
+msgstr ""
+
+#: includes/class-mugvio-clipart.php:37
+msgid "Celebration"
+msgstr ""
+
+#: includes/class-mugvio-clipart.php:38
+msgid "Coffee"
+msgstr ""
+
+#: includes/class-mugvio-clipart.php:39
+msgid "Nature"
+msgstr ""
+
+#: includes/class-mugvio-clipart.php:41
+#: assets/js/editor/editor.js:733
+msgid "Heart"
+msgstr ""
+
+#: includes/class-mugvio-clipart.php:42
+msgid "Hearts"
+msgstr ""
+
+#: includes/class-mugvio-clipart.php:43
+msgid "Sparkle"
+msgstr ""
+
+#: includes/class-mugvio-clipart.php:44
+msgid "Star"
+msgstr ""
+
+#: includes/class-mugvio-clipart.php:45
+msgid "Cake"
+msgstr ""
+
+#: includes/class-mugvio-clipart.php:46
+msgid "Balloon"
+msgstr ""
+
+#: includes/class-mugvio-clipart.php:47
+msgid "Crown"
+msgstr ""
+
+#: includes/class-mugvio-clipart.php:48
+msgid "Coffee cup"
+msgstr ""
+
+#: includes/class-mugvio-clipart.php:49
+msgid "Coffee bean"
+msgstr ""
+
+#: includes/class-mugvio-clipart.php:50
+msgid "Flower"
+msgstr ""
+
+#: includes/class-mugvio-clipart.php:51
+msgid "Sun"
+msgstr ""
+
+#: includes/class-mugvio-clipart.php:52
+msgid "Paw"
+msgstr ""
+
+#: includes/class-mugvio-clipart.php:188
+msgid "Only administrators can add SVG files."
+msgstr ""
+
+#: includes/class-mugvio-clipart.php:191
+msgid "SVG files must be smaller than 300 KB."
+msgstr ""
+
+#: includes/class-mugvio-clipart.php:197
+msgid "This SVG file could not be used. Please export it again as a simple SVG."
+msgstr ""
+
+#: includes/class-mugvio-clipart.php:206
+#: includes/class-mugvio-clipart.php:221
+msgid "Please choose a PNG or SVG file."
+msgstr ""
+
+#: includes/class-mugvio-design.php:70
+#: includes/frontend/class-mugvio-ajax.php:240
+#: includes/frontend/class-mugvio-ajax.php:244
+msgid "Your design could not be read. Please try again."
+msgstr ""
+
+#: includes/class-mugvio-design.php:130
+msgid "One of your photos is missing. Please add it again."
+msgstr ""
+
+#: includes/class-mugvio-design.php:174
+#: assets/js/editor/editor.js:1116
+msgid "Your mug is still empty. Add some text or a photo first."
+msgstr ""
+
+#: includes/class-mugvio-design.php:224
+msgid "Mug"
+msgstr ""
+
+#. translators: 1: mug size (e.g. 11 oz), 2: mug style (e.g. White).
+#: includes/class-mugvio-design.php:226
+#, php-format
+msgid "%1$s · %2$s"
+msgstr ""
+
+#: includes/class-mugvio-design.php:238
+#: assets/js/editor/editor.js:358
+msgid "Text"
+msgstr ""
+
+#. translators: 1: text written by the customer, 2: font name.
+#: includes/class-mugvio-design.php:240
+#, php-format
+msgid "%1$s (%2$s)"
+msgstr ""
+
+#: includes/class-mugvio-design.php:250
+msgid "Photos"
+msgstr ""
+
+#: includes/class-mugvio-orders.php:86
+#: includes/class-mugvio-orders.php:143
+#: includes/class-mugvio-privacy.php:120
+msgid "Design preview"
+msgstr ""
+
+#: includes/class-mugvio-orders.php:147
+msgid "Personalized design"
+msgstr ""
+
+#. translators: 1: width in px, 2: height in px.
+#: includes/class-mugvio-orders.php:152
+#: includes/class-mugvio-orders.php:372
+#, php-format
+msgid "Print file ready · %1$d × %2$d px · 300 DPI"
+msgstr ""
+
+#: includes/class-mugvio-orders.php:154
+msgid "The print file is not on the server yet. Create it from the saved design below."
+msgstr ""
+
+#: includes/class-mugvio-orders.php:159
+msgid "Download print file"
+msgstr ""
+
+#. translators: %d: number of photos.
+#: includes/class-mugvio-orders.php:164
+#, php-format
+msgid "Download original photo (%d)"
+msgid_plural "Download original photos (%d)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-mugvio-orders.php:190
+msgid "Re-create print file"
+msgstr ""
+
+#: includes/class-mugvio-orders.php:190
+msgid "Create print file"
+msgstr ""
+
+#: includes/class-mugvio-orders.php:220
+msgid "Creating the print file…"
+msgstr ""
+
+#: includes/class-mugvio-orders.php:221
+msgid "Print file ready."
+msgstr ""
+
+#: includes/class-mugvio-orders.php:222
+#: includes/class-mugvio-orders.php:352
+msgid "The print file could not be created. Please try again."
+msgstr ""
+
+#: includes/class-mugvio-orders.php:262
+#: includes/class-mugvio-orders.php:346
+msgid "This order item has no personalized design."
+msgstr ""
+
+#: includes/class-mugvio-orders.php:281
+msgid "The print file is not on the server yet. Use \"Create print file\" on the order screen."
+msgstr ""
+
+#: includes/class-mugvio-orders.php:294
+msgid "The original photos are no longer on the server."
+msgstr ""
+
+#: includes/class-mugvio-orders.php:356
+#: includes/class-mugvio-orders.php:367
+msgid "The print file could not be saved."
+msgstr ""
+
+#. translators: %s: minimum WooCommerce version.
+#: includes/class-mugvio-plugin.php:117
+#, php-format
+msgid "Mugvio needs WooCommerce %s or newer to be installed and active."
+msgstr ""
+
+#: includes/class-mugvio-privacy.php:45
+#: includes/class-mugvio-privacy.php:59
+msgid "Mugvio personalized mug designs"
+msgstr ""
+
+#: includes/class-mugvio-privacy.php:107
+msgid "Order"
+msgstr ""
+
+#: includes/class-mugvio-privacy.php:126
+msgid "Personalized mug designs"
+msgstr ""
+
+#: includes/class-mugvio-privacy.php:171
+msgid "Personalized mug designs were kept because WooCommerce is set to keep order data on erasure requests."
+msgstr ""
+
+#: includes/class-mugvio-privacy.php:197
+msgid "Personalization"
+msgstr ""
+
+#: includes/class-mugvio-privacy.php:197
+msgid "Removed on request"
+msgstr ""
+
+#: includes/class-mugvio-privacy.php:208
+msgid "When you design a personalized mug, the photos you upload and the texts you write are stored on this website so we can show you a preview and print your mug. Photos are checked and re-saved, and location data (EXIF/GPS) is removed in your browser before upload."
+msgstr ""
+
+#: includes/class-mugvio-privacy.php:209
+msgid "Designs that are not ordered are deleted automatically after a limited time. Designs in an order are kept with the order for as long as order records are kept. These files are not shared with third parties by the personalization tool."
+msgstr ""
+
+#: includes/frontend/class-mugvio-ajax.php:117
+msgid "This product cannot be personalized."
+msgstr ""
+
+#: includes/frontend/class-mugvio-ajax.php:134
+msgid "You have uploaded a lot in a short time. Please wait a few minutes and try again."
+msgstr ""
+
+#: includes/frontend/class-mugvio-ajax.php:152
+msgid "No file was received. Please try again."
+msgstr ""
+
+#. translators: %d: maximum file size in megabytes.
+#: includes/frontend/class-mugvio-ajax.php:164
+#, php-format
+msgid "This file is too large. The limit is %d MB."
+msgstr ""
+
+#: includes/frontend/class-mugvio-ajax.php:167
+msgid "The upload did not finish. Please try again."
+msgstr ""
+
+#: includes/frontend/class-mugvio-ajax.php:173
+#: assets/js/editor/editor.js:1006
+msgid "Please choose a JPG, PNG or WEBP image."
+msgstr ""
+
+#: includes/frontend/class-mugvio-ajax.php:176
+msgid "This image is too large to process. Please use a smaller photo."
+msgstr ""
+
+#: includes/frontend/class-mugvio-ajax.php:200
+#: assets/js/editor/editor.js:1017
+msgid "This file could not be read as an image."
+msgstr ""
+
+#: includes/frontend/class-mugvio-ajax.php:211
+msgid "Your photo could not be saved. Please try again."
+msgstr ""
+
+#: includes/frontend/class-mugvio-ajax.php:258
+#: includes/frontend/class-mugvio-ajax.php:264
+msgid "Your design preview could not be saved. Please try again."
+msgstr ""
+
+#: includes/frontend/class-mugvio-frontend.php:180
+#: assets/js/editor/editor.js:330
+msgid "Design your mug"
+msgstr ""
+
+#: includes/frontend/class-mugvio-frontend.php:272
+msgid "Please enable JavaScript to design your mug."
+msgstr ""
+
+#: includes/pro/class-mugvio-pro__premium_only.php:139
+#: assets/js/pro__premium_only/pro.js:35
+msgid "3D view"
+msgstr ""
+
+#: includes/pro/class-mugvio-pro__premium_only.php:140
+msgid "Open the editor in the 3D view"
+msgstr ""
+
+#: includes/pro/class-mugvio-pro__premium_only.php:141
+msgid "Showcase mode: slowly rotate the 3D mug until the shopper touches it"
+msgstr ""
+
+#: includes/pro/class-mugvio-pro__premium_only.php:142
+msgid "Devices without 3D support automatically use the 2D preview."
+msgstr ""
+
+#: includes/pro/class-mugvio-pro__premium_only.php:195
+msgid "Your own fonts"
+msgstr ""
+
+#: includes/pro/class-mugvio-pro__premium_only.php:210
+msgid "I have the right to use this font for printing products I sell (for example, it is open-licensed or I bought a commercial license)."
+msgstr ""
+
+#: includes/pro/class-mugvio-pro__premium_only.php:211
+msgid "Add font"
+msgstr ""
+
+#: includes/pro/class-mugvio-pro__premium_only.php:276
+msgid "Custom font"
+msgstr ""
+
+#: includes/pro/class-mugvio-pro__premium_only.php:317
+msgid "Download PDF"
+msgstr ""
+
+#: includes/pro/class-mugvio-pro__premium_only.php:339
+msgid "Download Mugvio print files (ZIP)"
+msgstr ""
+
+#: includes/pro/class-mugvio-pro__premium_only.php:404
+msgid "None of the selected orders has a Mugvio print file yet. Open an order and use \"Create print file\"."
+msgstr ""
+
+#: includes/pro/class-mugvio-pro__premium_only.php:406
+msgid "Your server cannot create ZIP files (the PHP Zip extension is missing). Download print files from each order instead."
+msgstr ""
+
+#: assets/js/editor/canvas-tools.js:470
+msgid "Part of your design is outside the print area and will be cut off."
+msgstr ""
+
+#: assets/js/editor/canvas-tools.js:474
+msgid "Part of your design is close to the handle and may be hard to see."
+msgstr ""
+
+#: assets/js/editor/canvas-tools.js:480
+msgid "left side"
+msgstr ""
+
+#: assets/js/editor/canvas-tools.js:480
+msgid "right side"
+msgstr ""
+
+#: assets/js/editor/canvas-tools.js:481
+#, js-format
+msgid "Selected on the %s"
+msgstr ""
+
+#: assets/js/editor/editor.js:214
+msgid "Undone"
+msgstr ""
+
+#: assets/js/editor/editor.js:221
+msgid "Redone"
+msgstr ""
+
+#: assets/js/editor/editor.js:246
+msgid "Design reset"
+msgstr ""
+
+#: assets/js/editor/editor.js:254
+#, js-format
+msgid "Template applied: %s"
+msgstr ""
+
+#: assets/js/editor/editor.js:327
+msgid "Mug preview"
+msgstr ""
+
+#: assets/js/editor/editor.js:333
+msgid "Edit history"
+msgstr ""
+
+#: assets/js/editor/editor.js:334
+msgid "Undo"
+msgstr ""
+
+#: assets/js/editor/editor.js:335
+msgid "Redo"
+msgstr ""
+
+#: assets/js/editor/editor.js:336
+msgid "Reset design"
+msgstr ""
+
+#: assets/js/editor/editor.js:341
+msgid "Click or tap a layer to select it. Drag to move, drag a corner to resize, drag the round handle to rotate. With the keyboard: arrow keys move, plus and minus resize, square brackets rotate, Delete removes, Escape deselects."
+msgstr ""
+
+#: assets/js/editor/editor.js:345
+msgid "Preview side"
+msgstr ""
+
+#: assets/js/editor/editor.js:346
+msgid "Left side"
+msgstr ""
+
+#: assets/js/editor/editor.js:347
+msgid "Right side"
+msgstr ""
+
+#: assets/js/editor/editor.js:348
+msgid "Full wrap"
+msgstr ""
+
+#: assets/js/editor/editor.js:353
+#: assets/js/editor/editor.js:355
+msgid "Design tools"
+msgstr ""
+
+#: assets/js/editor/editor.js:354
+msgid "Expand or collapse the design tools"
+msgstr ""
+
+#: assets/js/editor/editor.js:357
+#: assets/js/editor/editor.js:601
+msgid "Templates"
+msgstr ""
+
+#: assets/js/editor/editor.js:359
+#: assets/js/editor/editor.js:567
+msgid "Photo"
+msgstr ""
+
+#: assets/js/editor/editor.js:361
+msgctxt "mug options tab"
+msgid "Mug"
+msgstr ""
+
+#: assets/js/editor/editor.js:371
+#: assets/js/editor/editor.js:484
+msgid "Saved on this device"
+msgstr ""
+
+#: assets/js/editor/editor.js:460
+msgid "Preview of your mug, left side"
+msgstr ""
+
+#: assets/js/editor/editor.js:461
+msgid "Preview of your mug, right side"
+msgstr ""
+
+#: assets/js/editor/editor.js:462
+msgid "Preview of the full print area, unrolled"
+msgstr ""
+
+#: assets/js/editor/editor.js:476
+#, js-format
+msgid "%1$s mug · %2$s"
+msgstr ""
+
+#: assets/js/editor/editor.js:482
+#: assets/js/editor/editor.js:490
+msgid "You're offline — your design is saved on this device."
+msgstr ""
+
+#: assets/js/editor/editor.js:563
+msgid "Empty text"
+msgstr ""
+
+#: assets/js/editor/editor.js:567
+msgid "Photo placeholder"
+msgstr ""
+
+#: assets/js/editor/editor.js:568
+msgid "Tap to add your photo"
+msgstr ""
+
+#: assets/js/editor/editor.js:569
+msgid "Uploading…"
+msgstr ""
+
+#: assets/js/editor/editor.js:570
+msgid "Upload failed"
+msgstr ""
+
+#: assets/js/editor/editor.js:578
+#, js-format
+msgid "Edit %s"
+msgstr ""
+
+#: assets/js/editor/editor.js:579
+msgid "Upload progress"
+msgstr ""
+
+#: assets/js/editor/editor.js:581
+msgid "Try again"
+msgstr ""
+
+#: assets/js/editor/editor.js:583
+msgid "Bring forward"
+msgstr ""
+
+#: assets/js/editor/editor.js:584
+msgid "Send backward"
+msgstr ""
+
+#: assets/js/editor/editor.js:585
+msgid "Show layer"
+msgstr ""
+
+#: assets/js/editor/editor.js:585
+msgid "Hide layer"
+msgstr ""
+
+#: assets/js/editor/editor.js:586
+msgid "Delete layer"
+msgstr ""
+
+#: assets/js/editor/editor.js:600
+msgid "Start with a template"
+msgstr ""
+
+#: assets/js/editor/editor.js:609
+msgid "Templates replace your current design. You can undo at any time."
+msgstr ""
+
+#: assets/js/editor/editor.js:635
+msgid "Text layers"
+msgstr ""
+
+#: assets/js/editor/editor.js:637
+msgid "Add text"
+msgstr ""
+
+#: assets/js/editor/editor.js:644
+#: assets/js/editor/editor.js:758
+msgid "All"
+msgstr ""
+
+#: assets/js/editor/editor.js:654
+#: assets/js/editor/editor.js:972
+msgid "Your text"
+msgstr ""
+
+#: assets/js/editor/editor.js:662
+msgid "Font"
+msgstr ""
+
+#: assets/js/editor/editor.js:663
+msgid "Font categories"
+msgstr ""
+
+#: assets/js/editor/editor.js:672
+msgid "missing characters"
+msgstr ""
+
+#: assets/js/editor/editor.js:680
+#: assets/js/editor/editor.js:771
+msgid "Color"
+msgstr ""
+
+#: assets/js/editor/editor.js:684
+#: assets/js/editor/editor.js:746
+#: assets/js/editor/editor.js:777
+#: assets/js/editor/editor.js:811
+msgid "Size"
+msgstr ""
+
+#: assets/js/editor/editor.js:685
+msgid "Letter spacing"
+msgstr ""
+
+#: assets/js/editor/editor.js:688
+msgid "Curve"
+msgstr ""
+
+#: assets/js/editor/editor.js:691
+msgid "Style"
+msgstr ""
+
+#: assets/js/editor/editor.js:693
+msgid "Alignment"
+msgstr ""
+
+#: assets/js/editor/editor.js:695
+msgid "Align left"
+msgstr ""
+
+#: assets/js/editor/editor.js:696
+msgid "Align center"
+msgstr ""
+
+#: assets/js/editor/editor.js:697
+msgid "Align right"
+msgstr ""
+
+#: assets/js/editor/editor.js:705
+msgid "Text style"
+msgstr ""
+
+#: assets/js/editor/editor.js:706
+msgid "Bold"
+msgstr ""
+
+#: assets/js/editor/editor.js:707
+msgid "Italic"
+msgstr ""
+
+#: assets/js/editor/editor.js:720
+msgid "Add a photo"
+msgstr ""
+
+#: assets/js/editor/editor.js:721
+#, js-format
+msgid "Drag & drop or browse · JPG, PNG or WEBP · up to %d MB"
+msgstr ""
+
+#: assets/js/editor/editor.js:730
+msgid "Square"
+msgstr ""
+
+#: assets/js/editor/editor.js:732
+msgid "Circle"
+msgstr ""
+
+#: assets/js/editor/editor.js:736
+msgid "Print quality"
+msgstr ""
+
+#: assets/js/editor/editor.js:737
+msgid "Add your photo to replace the placeholder."
+msgstr ""
+
+#: assets/js/editor/editor.js:740
+#: assets/js/editor/editor.js:741
+msgid "Shape"
+msgstr ""
+
+#: assets/js/editor/editor.js:747
+#: assets/js/editor/editor.js:778
+msgid "Rotate"
+msgstr ""
+
+#: assets/js/editor/editor.js:757
+msgid "Clipart categories"
+msgstr ""
+
+#: assets/js/editor/editor.js:762
+#, js-format
+msgid "Add %s"
+msgstr ""
+
+#: assets/js/editor/editor.js:804
+msgid "Classic glossy"
+msgstr ""
+
+#: assets/js/editor/editor.js:805
+msgid "Bold and dark"
+msgstr ""
+
+#: assets/js/editor/editor.js:806
+msgid "A pop of color"
+msgstr ""
+
+#: assets/js/editor/editor.js:807
+msgid "Inside & handle"
+msgstr ""
+
+#: assets/js/editor/editor.js:807
+msgid "Two-tone"
+msgstr ""
+
+#: assets/js/editor/editor.js:812
+msgid "Mug size"
+msgstr ""
+
+#: assets/js/editor/editor.js:817
+msgid "Mug style"
+msgstr ""
+
+#: assets/js/editor/editor.js:844
+msgid "Custom color"
+msgstr ""
+
+#: assets/js/editor/editor.js:858
+msgid "Off"
+msgstr ""
+
+#: assets/js/editor/editor.js:896
+#, js-format
+msgid "This font can’t display: %s. Try another font."
+msgstr ""
+
+#: assets/js/editor/editor.js:905
+msgid "Great print quality"
+msgstr ""
+
+#: assets/js/editor/editor.js:905
+msgid "OK print quality"
+msgstr ""
+
+#: assets/js/editor/editor.js:905
+msgid "Low print quality"
+msgstr ""
+
+#: assets/js/editor/editor.js:910
+msgid "Your photo will print sharp and clear."
+msgstr ""
+
+#: assets/js/editor/editor.js:911
+msgid "It will print fine. For the sharpest result, make the photo a little smaller."
+msgstr ""
+
+#: assets/js/editor/editor.js:912
+msgid "This photo may look blurry. Make it smaller or choose a larger photo."
+msgstr ""
+
+#: assets/js/editor/editor.js:921
+#, js-format
+msgid "%d DPI"
+msgstr ""
+
+#: assets/js/editor/editor.js:965
+msgid "Moved forward"
+msgstr ""
+
+#: assets/js/editor/editor.js:965
+msgid "Moved backward"
+msgstr ""
+
+#: assets/js/editor/editor.js:980
+msgid "Text added"
+msgstr ""
+
+#: assets/js/editor/editor.js:989
+msgid "Clipart added"
+msgstr ""
+
+#: assets/js/editor/editor.js:1002
+msgid "HEIC photos aren't supported yet — please choose a JPG or PNG."
+msgstr ""
+
+#: assets/js/editor/editor.js:1010
+#, js-format
+msgid "This photo is too large. The limit is %d MB."
+msgstr ""
+
+#: assets/js/editor/editor.js:1052
+msgid "Photo added"
+msgstr ""
+
+#: assets/js/editor/editor.js:1090
+msgid "You're offline. Your photo will upload when you try again."
+msgstr ""
+
+#: assets/js/editor/editor.js:1091
+msgid "Your photo could not be uploaded. Please try again."
+msgstr ""
+
+#: assets/js/editor/editor.js:1106
+msgid "Please wait until your photo has finished uploading."
+msgstr ""
+
+#: assets/js/editor/editor.js:1108
+msgid "One of your photos could not be uploaded. Please try again."
+msgstr ""
+
+#: assets/js/editor/editor.js:1110
+#: assets/js/editor/editor.js:1111
+msgid "Please add your photo."
+msgstr ""
+
+#: assets/js/editor/editor.js:1113
+msgid "Please fill in your text."
+msgstr ""
+
+#: assets/js/editor/editor.js:1114
+msgid "Please add your text."
+msgstr ""
+
+#: assets/js/editor/editor.js:1149
+msgid "Layer deleted"
+msgstr ""
+
+#: assets/js/editor/editor.js:1260
+#, js-format
+msgid "Mug size: %s"
+msgstr ""
+
+#: assets/js/editor/templates.js:38
+msgid "COFFEE FIRST"
+msgstr ""
+
+#: assets/js/editor/templates.js:47
+msgid "Family"
+msgstr ""
+
+#: assets/js/editor/templates.js:48
+msgid "IS EVERYTHING"
+msgstr ""
+
+#: assets/js/editor/templates.js:55
+msgid "Happy Birthday"
+msgstr ""
+
+#: assets/js/editor/templates.js:67
+msgid "Best Mom Ever"
+msgstr ""
+
+#: assets/js/editor/templates.js:68
+msgid "LOVE YOU ALWAYS"
+msgstr ""
+
+#: assets/js/editor/templates.js:77
+msgid "You & Me"
+msgstr ""
+
+#: assets/js/editor/templates.js:78
+msgid "FOREVER"
+msgstr ""
+
+#: assets/js/editor/templates.js:85
+msgid "But first,"
+msgstr ""
+
+#: assets/js/editor/templates.js:86
+msgid "COFFEE"
+msgstr ""
+
+#: assets/js/mugvio-product.js:44
+msgid "Connection lost. Please check your internet and try again."
+msgstr ""
+
+#: assets/js/mugvio-product.js:45
+msgid "The upload took too long. Please try again."
+msgstr ""
+
+#: assets/js/mugvio-product.js:101
+msgid "Saving your design…"
+msgstr ""
+
+#: assets/js/pro__premium_only/pro.js:52
+msgid "Drag to spin · pinch or scroll to zoom"
+msgstr ""
+
+#: assets/js/pro__premium_only/pro.js:53
+msgid "Save image"
+msgstr ""
+
+#: assets/js/pro__premium_only/pro.js:69
+msgid "3D preview of your mug. Drag to rotate."
+msgstr ""
+
+#: assets/js/pro__premium_only/pro.js:89
+msgid "My mug"
+msgstr ""
+
+#: assets/js/pro__premium_only/pro.js:100
+msgid "Image saved"
+msgstr ""
+
+#: assets/js/pro__premium_only/pro.js:109
+msgid "3D is not available on this device. The 2D preview shows your design."
+msgstr ""
+
+#: assets/js/pro__premium_only/templates-pro.js:14
+msgid "Father's Day"
+msgstr ""
+
+#: assets/js/pro__premium_only/templates-pro.js:16
+msgid "BEST DAD"
+msgstr ""
+
+#: assets/js/pro__premium_only/templates-pro.js:17
+msgid "since 1990"
+msgstr ""
+
+#: assets/js/pro__premium_only/templates-pro.js:23
+msgid "Valentine's Day"
+msgstr ""
+
+#: assets/js/pro__premium_only/templates-pro.js:26
+msgid "Be mine"
+msgstr ""
+
+#: assets/js/pro__premium_only/templates-pro.js:27
+msgid "FOREVER & ALWAYS"
+msgstr ""
+
+#: assets/js/pro__premium_only/templates-pro.js:32
+msgid "Christmas"
+msgstr ""
+
+#: assets/js/pro__premium_only/templates-pro.js:34
+msgid "Merry Christmas"
+msgstr ""
+
+#: assets/js/pro__premium_only/templates-pro.js:36
+msgid "& HAPPY NEW YEAR"
+msgstr ""
+
+#: assets/js/pro__premium_only/templates-pro.js:42
+msgid "New Year"
+msgstr ""
+
+#: assets/js/pro__premium_only/templates-pro.js:44
+msgid "Cheers to"
+msgstr ""
+
+#: assets/js/pro__premium_only/templates-pro.js:45
+msgid "NEW BEGINNINGS"
+msgstr ""
+
+#: assets/js/pro__premium_only/templates-pro.js:52
+msgid "Graduation"
+msgstr ""
+
+#: assets/js/pro__premium_only/templates-pro.js:54
+msgid "Class of"
+msgstr ""
+
+#: assets/js/pro__premium_only/templates-pro.js:61
+msgid "Teacher"
+msgstr ""
+
+#: assets/js/pro__premium_only/templates-pro.js:63
+#: assets/js/pro__premium_only/templates-pro.js:106
+#: assets/js/pro__premium_only/templates-pro.js:108
+msgid "Thank you"
+msgstr ""
+
+#: assets/js/pro__premium_only/templates-pro.js:64
+msgid "for helping me grow"
+msgstr ""
+
+#: assets/js/pro__premium_only/templates-pro.js:70
+msgid "Wedding"
+msgstr ""
+
+#: assets/js/pro__premium_only/templates-pro.js:72
+msgid "Mr & Mrs"
+msgstr ""
+
+#: assets/js/pro__premium_only/templates-pro.js:73
+msgid "EST. 2026"
+msgstr ""
+
+#: assets/js/pro__premium_only/templates-pro.js:79
+msgid "Anniversary"
+msgstr ""
+
+#: assets/js/pro__premium_only/templates-pro.js:82
+msgid "YEARS TOGETHER"
+msgstr ""
+
+#: assets/js/pro__premium_only/templates-pro.js:88
+msgid "Pet lover"
+msgstr ""
+
+#: assets/js/pro__premium_only/templates-pro.js:90
+msgid "Dog mom"
+msgstr ""
+
+#: assets/js/pro__premium_only/templates-pro.js:97
+msgid "Grandma"
+msgstr ""
+
+#: assets/js/pro__premium_only/templates-pro.js:99
+msgid "World’s best"
+msgstr ""
+
+#: assets/js/pro__premium_only/templates-pro.js:100
+msgid "GRANDMA"
+msgstr ""
+
+#: assets/js/pro__premium_only/templates-pro.js:114
+msgid "Office humor"
+msgstr ""
+
+#: assets/js/pro__premium_only/templates-pro.js:116
+msgid "This might be"
+msgstr ""
+
+#: assets/js/pro__premium_only/templates-pro.js:117
+msgid "WINE"
+msgstr ""
