@@ -42,6 +42,7 @@ class Mugvio_Uninstaller {
 			delete_option( $option );
 		}
 		delete_metadata( 'user', 0, 'mugvio_hide_pro_link', '', true );
+		delete_metadata( 'user', 0, 'mugvio_hide_feedback', '', true );
 
 		// Remove product meta created by Mugvio.
 		delete_post_meta_by_key( '_mugvio_enabled' );

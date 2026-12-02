@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Mugvio – Mug Personalizer for WooCommerce 1.0.1\n"
+"Project-Id-Version: Mugvio – Mug Personalizer for WooCommerce 1.0.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/mugvio\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-02T21:38:42+00:00\n"
+"POT-Creation-Date: 2026-12-02T21:59:12+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: mugvio\n"
@@ -39,40 +39,53 @@ msgstr ""
 msgid "https://berkayyavuz.com"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:55
-#: includes/admin/class-mugvio-admin.php:56
-#: includes/admin/class-mugvio-admin.php:186
+#: includes/admin/class-mugvio-admin.php:68
+#: includes/admin/class-mugvio-admin.php:69
+#: includes/admin/class-mugvio-admin.php:216
 #: includes/admin/class-mugvio-product-tab.php:32
 msgid "Mugvio"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:63
+#: includes/admin/class-mugvio-admin.php:76
 msgid "Mugvio Settings"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:63
-#: includes/admin/class-mugvio-admin.php:140
+#: includes/admin/class-mugvio-admin.php:76
+#: includes/admin/class-mugvio-admin.php:153
 msgid "Settings"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:171
+#: includes/admin/class-mugvio-admin.php:168
+msgid "Rate Mugvio ★★★★★"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:169
+#: includes/admin/class-mugvio-admin.php:263
+msgid "Request a feature"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:170
+msgid "Support"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:201
 msgid "You do not have permission to access this page."
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:175
+#: includes/admin/class-mugvio-admin.php:205
 msgid "Appearance"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:176
+#: includes/admin/class-mugvio-admin.php:206
 msgid "Uploads & privacy"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:177
+#: includes/admin/class-mugvio-admin.php:207
 #: includes/admin/class-mugvio-product-tab.php:196
 msgid "Fonts"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:178
+#: includes/admin/class-mugvio-admin.php:208
 #: includes/class-mugvio-clipart.php:226
 #: includes/class-mugvio-design.php:256
 #: assets/js/editor/editor.js:360
@@ -81,332 +94,349 @@ msgstr ""
 msgid "Clipart"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:187
+#: includes/admin/class-mugvio-admin.php:217
 msgid "Personalized mugs with a live preview and print-ready files."
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:194
+#: includes/admin/class-mugvio-admin.php:224
 msgid "Mugvio settings sections"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:221
+#: includes/admin/class-mugvio-admin.php:256
+#: includes/admin/class-mugvio-admin.php:303
+msgid "Hide this card"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:258
+msgid "Enjoying Mugvio?"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:259
+msgid "A short review on WordPress.org helps other shops find Mugvio. Missing something? Tell us which feature you would like next."
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:262
+msgid "Leave a review"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:264
+msgid "Get help"
+msgstr ""
+
+#: includes/admin/class-mugvio-admin.php:277
 msgid "Your sample mug product is ready. Open it to see the editor in action."
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:222
+#: includes/admin/class-mugvio-admin.php:278
 msgid "Clipart added."
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:223
+#: includes/admin/class-mugvio-admin.php:279
 msgid "Clipart removed."
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:224
+#: includes/admin/class-mugvio-admin.php:280
 msgid "The clipart could not be added. Please use a PNG file (or a simple SVG if you are an administrator)."
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:225
+#: includes/admin/class-mugvio-admin.php:281
 #: assets/js/mugvio-product.js:42
 msgid "Something went wrong. Please try again."
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:247
-msgid "Hide this card"
-msgstr ""
-
-#: includes/admin/class-mugvio-admin.php:252
+#: includes/admin/class-mugvio-admin.php:308
 msgid "Let shoppers spin their mug in 3D"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:253
+#: includes/admin/class-mugvio-admin.php:309
 msgid "With Mugvio Pro, customers see their own design on a realistic 3D mug, turn it with a finger and zoom in — the moment they fall in love with it."
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:255
+#: includes/admin/class-mugvio-admin.php:311
 msgid "3D mug view and auto-rotating showcase"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:256
+#: includes/admin/class-mugvio-admin.php:312
 msgid "\"Save image\" for shoppers to share their mug"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:257
+#: includes/admin/class-mugvio-admin.php:313
 msgid "12 extra templates and your own fonts"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:258
+#: includes/admin/class-mugvio-admin.php:314
 msgid "PDF print files and bulk ZIP downloads"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:261
+#: includes/admin/class-mugvio-admin.php:317
 msgid "Explore Pro"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:263
+#: includes/admin/class-mugvio-admin.php:319
 msgid "Try Pro free for 7 days"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:305
+#: includes/admin/class-mugvio-admin.php:361
 msgid "Create your first personalized mug"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:306
+#: includes/admin/class-mugvio-admin.php:362
 msgid "Create a ready-made sample product, or open any product and tick \"Personalized mug\" in the Mugvio tab."
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:308
+#: includes/admin/class-mugvio-admin.php:364
 msgid "Edit product"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:310
+#: includes/admin/class-mugvio-admin.php:366
 msgid "Create a sample mug product"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:311
+#: includes/admin/class-mugvio-admin.php:367
 msgid "Choose a product"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:316
+#: includes/admin/class-mugvio-admin.php:372
 msgid "Make it match your store"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:317
+#: includes/admin/class-mugvio-admin.php:373
 msgid "Pick the accent color, corner style and where the editor appears."
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:318
+#: includes/admin/class-mugvio-admin.php:374
 msgid "Appearance settings"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:322
+#: includes/admin/class-mugvio-admin.php:378
 msgid "Try it like a customer"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:323
+#: includes/admin/class-mugvio-admin.php:379
 msgid "Design a mug, add it to the cart and place a test order. The print file waits for you on the order screen."
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:324
+#: includes/admin/class-mugvio-admin.php:380
 msgid "View the product"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:330
+#: includes/admin/class-mugvio-admin.php:386
 msgid "Quick start"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:331
+#: includes/admin/class-mugvio-admin.php:387
 msgid "Hide guide"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:338
+#: includes/admin/class-mugvio-admin.php:394
 msgid "(done)"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:367
+#: includes/admin/class-mugvio-admin.php:423
 msgid "Editor look"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:370
+#: includes/admin/class-mugvio-admin.php:426
 #: includes/admin/class-mugvio-product-tab.php:342
 #: assets/js/editor/editor.js:830
 msgid "Accent color"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:373
+#: includes/admin/class-mugvio-admin.php:429
 msgid "Leave empty to use your theme’s accent color."
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:377
-#: includes/admin/class-mugvio-admin.php:388
+#: includes/admin/class-mugvio-admin.php:433
+#: includes/admin/class-mugvio-admin.php:444
 msgid "Corners"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:384
+#: includes/admin/class-mugvio-admin.php:440
 msgid "Sharp"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:385
+#: includes/admin/class-mugvio-admin.php:441
 #: assets/js/editor/editor.js:731
 msgid "Rounded"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:386
+#: includes/admin/class-mugvio-admin.php:442
 msgid "Extra round"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:394
-#: includes/admin/class-mugvio-admin.php:405
+#: includes/admin/class-mugvio-admin.php:450
+#: includes/admin/class-mugvio-admin.php:461
 msgid "Panel"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:401
+#: includes/admin/class-mugvio-admin.php:457
 msgid "Light"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:402
+#: includes/admin/class-mugvio-admin.php:458
 msgid "Dark"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:403
+#: includes/admin/class-mugvio-admin.php:459
 msgid "Match device"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:413
-#: includes/admin/class-mugvio-admin.php:424
+#: includes/admin/class-mugvio-admin.php:469
+#: includes/admin/class-mugvio-admin.php:480
 msgid "Editor position on the product page"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:419
+#: includes/admin/class-mugvio-admin.php:475
 msgid "Instead of the product images"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:419
+#: includes/admin/class-mugvio-admin.php:475
 msgid "Recommended. The live mug preview takes the place of the gallery, next to the price and Add to cart."
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:420
+#: includes/admin/class-mugvio-admin.php:476
 msgid "Full width below the product summary"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:420
+#: includes/admin/class-mugvio-admin.php:476
 msgid "Best for wide layouts."
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:421
+#: includes/admin/class-mugvio-admin.php:477
 msgid "Above the Add to cart button"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:421
+#: includes/admin/class-mugvio-admin.php:477
 msgid "Inside the product summary column."
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:422
+#: includes/admin/class-mugvio-admin.php:478
 msgid "Only where I place the shortcode"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:422
+#: includes/admin/class-mugvio-admin.php:478
 msgid "Use [mugvio_designer] or [mugvio_designer product_id=\"123\"]."
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:440
+#: includes/admin/class-mugvio-admin.php:496
 msgid "Customer photos"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:443
+#: includes/admin/class-mugvio-admin.php:499
 msgid "Maximum photo size"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:444
+#: includes/admin/class-mugvio-admin.php:500
 msgid "MB"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:445
+#: includes/admin/class-mugvio-admin.php:501
 msgid "Large photos are resized in the browser before upload, so most phone photos stay well below this."
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:448
+#: includes/admin/class-mugvio-admin.php:504
 msgid "Uploads per visitor per hour"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:450
+#: includes/admin/class-mugvio-admin.php:506
 msgid "Protects your server from abuse."
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:455
+#: includes/admin/class-mugvio-admin.php:511
 msgid "Privacy"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:458
+#: includes/admin/class-mugvio-admin.php:514
 msgid "Delete unused designs after"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:459
+#: includes/admin/class-mugvio-admin.php:515
 msgid "days"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:460
+#: includes/admin/class-mugvio-admin.php:516
 msgid "Photos and designs that never became an order are removed automatically. Designs in orders are kept with the order."
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:463
+#: includes/admin/class-mugvio-admin.php:519
 msgid "When deleting the plugin"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:464
+#: includes/admin/class-mugvio-admin.php:520
 msgid "Also delete all Mugvio data (settings, customer photos, previews and print files)"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:520
+#: includes/admin/class-mugvio-admin.php:576
 msgid "Latin"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:521
+#: includes/admin/class-mugvio-admin.php:577
 msgid "Extended Latin (Turkish, Polish …)"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:522
+#: includes/admin/class-mugvio-admin.php:578
 msgid "Japanese"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:526
+#: includes/admin/class-mugvio-admin.php:582
 msgid "Font library"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:527
+#: includes/admin/class-mugvio-admin.php:583
 msgid "All fonts are open-licensed (SIL Open Font License), included with the plugin and loaded only when a shopper uses them. Choose which fonts each product offers in its Mugvio tab."
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:567
+#: includes/admin/class-mugvio-admin.php:623
 msgid "Add your own clipart"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:572
+#: includes/admin/class-mugvio-admin.php:628
 #: includes/pro/class-mugvio-pro__premium_only.php:199
 msgid "File"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:576
+#: includes/admin/class-mugvio-admin.php:632
 #: includes/pro/class-mugvio-pro__premium_only.php:200
 msgid "Name"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:580
+#: includes/admin/class-mugvio-admin.php:636
 #: includes/pro/class-mugvio-pro__premium_only.php:201
 msgid "Category"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:582
+#: includes/admin/class-mugvio-admin.php:638
 #: includes/class-mugvio-clipart.php:40
 msgid "My clipart"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:592
+#: includes/admin/class-mugvio-admin.php:648
 msgid "PNG with a transparent background, or SVG. SVG files are cleaned for security; SVGs drawn with \"currentColor\" can be recolored by shoppers."
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:593
+#: includes/admin/class-mugvio-admin.php:649
 msgid "PNG with a transparent background."
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:597
+#: includes/admin/class-mugvio-admin.php:653
 msgid "Add clipart"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:603
+#: includes/admin/class-mugvio-admin.php:659
 msgid "Your clipart"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:609
+#: includes/admin/class-mugvio-admin.php:665
 #: includes/pro/class-mugvio-pro__premium_only.php:218
 msgid "Remove"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:617
+#: includes/admin/class-mugvio-admin.php:673
 msgid "Starter set"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:646
-#: includes/admin/class-mugvio-admin.php:656
+#: includes/admin/class-mugvio-admin.php:702
+#: includes/admin/class-mugvio-admin.php:712
 #: includes/class-mugvio-orders.php:258
 #: includes/class-mugvio-orders.php:341
 #: includes/pro/class-mugvio-pro__premium_only.php:251
@@ -414,19 +444,19 @@ msgstr ""
 msgid "You do not have permission to do this."
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:659
+#: includes/admin/class-mugvio-admin.php:715
 msgid "Personalized Mug"
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:662
+#: includes/admin/class-mugvio-admin.php:718
 msgid "Glossy ceramic mug, personalized by you. Add names, photos and text — see it live before you order."
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:663
+#: includes/admin/class-mugvio-admin.php:719
 msgid "Dishwasher and microwave safe ceramic mug, printed in high definition. Design yours with the live preview above."
 msgstr ""
 
-#: includes/admin/class-mugvio-admin.php:698
+#: includes/admin/class-mugvio-admin.php:754
 #: includes/admin/class-mugvio-product-tab.php:103
 msgid "Personalized mug"
 msgstr ""

@@ -4,7 +4,7 @@
  * Plugin Name:          Mugvio – Mug Personalizer for WooCommerce
  * Plugin URI:           https://berkayyavuz.com/mugvio
  * Description:          Let customers design personalized mugs with live preview, photos and text. Print-ready files for every order.
- * Version:              1.0.1
+ * Version:              1.0.2
  * Requires at least:    6.4
  * Requires PHP:         7.4
  * Requires Plugins:     woocommerce
@@ -24,7 +24,7 @@ if ( function_exists( 'mugvio_fs' ) ) {
     // Another copy (Free or Pro) is already active: let Freemius switch between them.
     mugvio_fs()->set_basename( false, __FILE__ );
 } else {
-    define( 'MUGVIO_VERSION', '1.0.1' );
+    define( 'MUGVIO_VERSION', '1.0.2' );
     define( 'MUGVIO_FILE', __FILE__ );
     define( 'MUGVIO_DIR', plugin_dir_path( __FILE__ ) );
     define( 'MUGVIO_URL', plugin_dir_url( __FILE__ ) );

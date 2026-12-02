@@ -5,7 +5,7 @@ Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
 Requires Plugins: woocommerce
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -99,6 +99,9 @@ Yes. All texts are translatable, including the editor.
 
 == Changelog ==
 
+= 1.0.2 =
+* New: quick links to rate Mugvio, request a feature or get help (settings page and Plugins screen). They open the plugin's WordPress.org pages; the settings card can be dismissed.
+
 = 1.0.1 =
 * Full plugin name: "Mugvio – Mug Personalizer for WooCommerce".
 * Tested up to WordPress 7.2.
@@ -107,6 +110,9 @@ Yes. All texts are translatable, including the editor.
 * Initial release.
 
 == Upgrade Notice ==
+
+= 1.0.2 =
+Adds links to rate Mugvio and request features.
 
 = 1.0.1 =
 Display name update only; no functional changes.

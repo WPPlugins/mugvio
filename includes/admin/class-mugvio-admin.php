@@ -23,6 +23,18 @@ final class Mugvio_Admin {
 	const META_PRO_HIDDEN = 'mugvio_hide_pro_link';
 
 	/**
+	 * User meta: the shop manager hid the feedback card.
+	 */
+	const META_FEEDBACK_HIDDEN = 'mugvio_hide_feedback';
+
+	/**
+	 * WordPress.org links: write a review, open a support topic (feature requests / help).
+	 */
+	const URL_REVIEW  = 'https://wordpress.org/support/plugin/mugvio/reviews/#new-post';
+	const URL_FORUM   = 'https://wordpress.org/support/plugin/mugvio/#new-topic-0';
+	const URL_SUPPORT = 'https://wordpress.org/support/plugin/mugvio/';
+
+	/**
 	 * Option: the quick start guide was dismissed.
 	 */
 	const OPTION_GUIDE = 'mugvio_guide_dismissed';
@@ -42,7 +54,8 @@ final class Mugvio_Admin {
 		add_action( 'admin_init', array( $this, 'register_settings' ) );
 		add_action( 'admin_enqueue_scripts', array( $this, 'enqueue' ) );
 		add_filter( 'plugin_action_links_' . MUGVIO_BASENAME, array( $this, 'action_links' ) );
-		foreach ( array( 'create_sample', 'clipart_upload', 'clipart_delete', 'hide_pro', 'hide_guide' ) as $action ) {
+		add_filter( 'plugin_row_meta', array( $this, 'row_meta' ), 10, 2 );
+		foreach ( array( 'create_sample', 'clipart_upload', 'clipart_delete', 'hide_pro', 'hide_guide', 'hide_feedback' ) as $action ) {
 			add_action( 'admin_post_mugvio_' . $action, array( $this, 'handle_' . $action ) );
 		}
 	}
@@ -142,6 +155,23 @@ final class Mugvio_Admin {
 	}
 
 	/**
+	 * Adds review / feature request / support links below the plugin description on the Plugins screen.
+	 *
+	 * @param string[] $links Existing meta links.
+	 * @param string   $file  Plugin basename of the row.
+	 * @return string[]
+	 */
+	public function row_meta( $links, $file ) {
+		if ( MUGVIO_BASENAME !== $file ) {
+			return $links;
+		}
+		$links[] = '<a href="' . esc_url( self::URL_REVIEW ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Rate Mugvio ★★★★★', 'mugvio' ) . '</a>';
+		$links[] = '<a href="' . esc_url( self::URL_FORUM ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Request a feature', 'mugvio' ) . '</a>';
+		$links[] = '<a href="' . esc_url( self::URL_SUPPORT ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Support', 'mugvio' ) . '</a>';
+		return $links;
+	}
+
+	/**
 	 * Settings page URL.
 	 *
 	 * @param string $tab Tab.
@@ -207,7 +237,33 @@ final class Mugvio_Admin {
 				}
 				?>
 			</div>
+			<?php $this->render_feedback(); ?>
 		</div>
+		<?php
+	}
+
+	/**
+	 * Quiet, dismissible card at the bottom of the settings page: review, feature request, help.
+	 * All links open the plugin's WordPress.org pages; nothing is sent from the site.
+	 */
+	private function render_feedback() {
+		if ( get_user_meta( get_current_user_id(), self::META_FEEDBACK_HIDDEN, true ) ) {
+			return;
+		}
+		$hide = wp_nonce_url( admin_url( 'admin-post.php?action=mugvio_hide_feedback' ), 'mugvio_hide_feedback' );
+		?>
+		<section class="mugvio-feedback" aria-labelledby="mugvio-feedback-title">
+			<a class="mugvio-feedback__hide" href="<?php echo esc_url( $hide ); ?>" aria-label="<?php esc_attr_e( 'Hide this card', 'mugvio' ); ?>">&times;</a>
+			<div class="mugvio-feedback__text">
+				<h2 id="mugvio-feedback-title"><?php esc_html_e( 'Enjoying Mugvio?', 'mugvio' ); ?></h2>
+				<p><?php esc_html_e( 'A short review on WordPress.org helps other shops find Mugvio. Missing something? Tell us which feature you would like next.', 'mugvio' ); ?></p>
+			</div>
+			<p class="mugvio-feedback__actions">
+				<a class="button button-primary" href="<?php echo esc_url( self::URL_REVIEW ); ?>" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">★</span> <?php esc_html_e( 'Leave a review', 'mugvio' ); ?></a>
+				<a class="button" href="<?php echo esc_url( self::URL_FORUM ); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Request a feature', 'mugvio' ); ?></a>
+				<a class="button-link" href="<?php echo esc_url( self::URL_SUPPORT ); ?>" target="_blank" rel="noopener noreferrer"><?php esc_html_e( 'Get help', 'mugvio' ); ?></a>
+			</p>
+		</section>
 		<?php
 	}
 
@@ -741,6 +797,15 @@ final class Mugvio_Admin {
 	public function handle_hide_pro() {
 		$this->guard( 'mugvio_hide_pro' );
 		update_user_meta( get_current_user_id(), self::META_PRO_HIDDEN, 1 );
+		$this->back( '' );
+	}
+
+	/**
+	 * Hides the feedback card for the current user.
+	 */
+	public function handle_hide_feedback() {
+		$this->guard( 'mugvio_hide_feedback' );
+		update_user_meta( get_current_user_id(), self::META_FEEDBACK_HIDDEN, 1 );
 		$this->back( '' );
 	}
 

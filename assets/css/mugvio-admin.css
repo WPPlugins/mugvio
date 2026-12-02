@@ -97,3 +97,13 @@
 .mugvio-pro a:focus { box-shadow: 0 0 0 2px #fff; outline: none; }
 @media (max-width: 782px) { .mugvio-pro { grid-template-columns: 1fr; } .mugvio-pro__media { width: 100%; height: 220px; } .mugvio-pro__body ul { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { .mugvio-pro__video { display: none; } .mugvio-pro__media { background: #3B1FA8 url("../images/pro-3d-preview.jpg") center / cover no-repeat; } }
+
+/* Feedback card (bottom of the settings page) */
+.mugvio-feedback { position: relative; display: flex; gap: 16px 24px; align-items: center; justify-content: space-between; flex-wrap: wrap; margin: 24px 0 8px; padding: 16px 44px 16px 20px; border: 1px solid #DCDCF5; border-radius: 12px; background: #F7F6FF; }
+.mugvio-feedback__text h2 { margin: 0 0 4px; font-size: 15px; color: #1d2327; }
+.mugvio-feedback__text p { margin: 0; color: #50575e; max-width: 640px; }
+.mugvio-feedback__actions { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin: 0; }
+.mugvio-feedback__actions .button { min-height: 36px; line-height: 34px; }
+.mugvio-feedback__actions .button-link { padding: 8px 4px; }
+.mugvio-feedback__hide { position: absolute; top: 8px; right: 10px; color: #50575e; text-decoration: none; font-size: 20px; line-height: 1; padding: 4px 6px; border-radius: 4px; }
+.mugvio-feedback__hide:hover, .mugvio-feedback__hide:focus { color: #1d2327; background: #E8E6FB; }
